@@ -1,0 +1,9 @@
+import{n as e,o as t}from"./rolldown-runtime-BCiCTKAo.js";import{r as n}from"./client-BW70DHsE.js";import{E as r,dt as i,ft as a,v as o}from"./iframe-n90x0Xd7.js";import{n as s,t as c}from"./useColors-uS4YpV-R.js";import{n as l,t as u}from"./Text-BqSngVsc.js";import{c as d,l as f,t as p}from"./assets-BoFko_ME.js";function m({text:e,containerStyle:t}){let n=s();return(0,h.jsxs)(i,{className:`mb-6 flex-row items-center gap-x-2 rounded-lg border border-solid border-black10  bg-backgroundBgSuccessSubtle p-2`,style:t,children:[(0,h.jsx)(i,{children:(0,h.jsx)(d,{stroke:n.textInputGreen})}),(0,h.jsx)(u,{className:`text-base font-semibold text-textTextSuccess`,children:e})]})}var h;function g(){return(g=e((()=>{n(),r(),l(),c(),p(),h=o(),m.__docgenInfo={description:``,methods:[],displayName:`SuccessBanner`,props:{text:{required:!0,tsType:{name:`string`},description:``},containerStyle:{required:!1,tsType:{name:`union`,raw:`StyleProp<ViewStyle> | undefined`,elements:[{name:`StyleProp`,elements:[{name:`ViewStyle`}],raw:`StyleProp<ViewStyle>`},{name:`undefined`}]},description:``}}}})))()}var _,v,y,b;function x(){return(x=e((()=>{g(),_={title:`Commons/Components/SuccessBanner`,component:m,tags:[`autodocs`]},v={args:{text:`Tímabókun staðfest`}},y={args:{text:`Þetta er mjög langur texti sem sýnir hvernig bannerinn hegðar sér með miklum texta`}},v.parameters={...v.parameters,docs:{...v.parameters?.docs,source:{originalSource:`{
+  args: {
+    text: 'Tímabókun staðfest'
+  }
+}`,...v.parameters?.docs?.source}}},y.parameters={...y.parameters,docs:{...y.parameters?.docs,source:{originalSource:`{
+  args: {
+    text: 'Þetta er mjög langur texti sem sýnir hvernig bannerinn hegðar sér með miklum texta'
+  }
+}`,...y.parameters?.docs?.source}}},b=[`Default`,`LongText`]})))()}x();export{v as Default,y as LongText,b as __namedExportsOrder,_ as default};
