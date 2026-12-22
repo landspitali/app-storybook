@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-CRPlNszT.js";import{t}from"./jsx-runtime-C2YpaNcU.js";import{_ as n,g as r,n as i,r as a,t as o}from"./module-DG5luVPj.js";function s(e){let t=a();return(0,c.jsx)(r,{color:t.greyPrimary,...e})}var c;function l(){return(l=e((()=>{o(),c=t(),s.__docgenInfo={description:``,methods:[],displayName:`Spinner`}})))()}export{l as n,s as t};

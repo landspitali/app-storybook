@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-CRPlNszT.js";import{b as t}from"./iframe-B95waPvb.js";import{f as n,p as r,t as i}from"./module-CUzCn8uM.js";var a,o;function s(){return(s=e((()=>{i(),a=t(),o=({children:e,className:t,...r})=>(0,a.jsx)(n,{className:t,...r,children:e}),o.__docgenInfo={description:``,methods:[],displayName:`Text`}})))()}export{s as n,o as t};

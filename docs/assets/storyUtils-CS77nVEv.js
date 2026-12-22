@@ -1,0 +1,1 @@
+import{n as e,o as t}from"./rolldown-runtime-CRPlNszT.js";import{r as n}from"./client-BA_u-2vq.js";import{t as r}from"./jsx-runtime-C2YpaNcU.js";function i(e){return function(t){let[,n]=o();return(0,a.jsx)(e,{...t,onChange:e=>{n({value:e}),t.onChange?.(e)}})}}var a,o;function s(){return(s=e((()=>{n(),a=r(),{useArgs:o}=__STORYBOOK_MODULE_PREVIEW_API__})))()}export{i as n,s as t};

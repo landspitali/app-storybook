@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-CRPlNszT.js";import{b as t}from"./iframe-B95waPvb.js";import{h as n,m as r,n as i,r as a,t as o}from"./module-CUzCn8uM.js";function s(e){let t=a();return(0,c.jsx)(r,{color:t.greyPrimary,...e})}var c;function l(){return(l=e((()=>{o(),c=t(),s.__docgenInfo={description:``,methods:[],displayName:`Spinner`}})))()}export{l as n,s as t};
